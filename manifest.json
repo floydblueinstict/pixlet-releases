@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T14:39:33Z",
+ "generated": "2026-11-28T19:26:07Z",
  "apps": [
   {
    "id": "calculator",
@@ -187,13 +187,13 @@
    "id": "mp3",
    "title": "Music",
    "description": "Music from the card and internet radio stations, with a spectrum analyzer; plays on Sonos and Google speakers too.",
-   "notes": "2.0: Internet Radio is now part of Music. Tap Radio at the top (Music to go back) for all the stations, genres, search, favorites and your own stations from the Internet Radio Pixlet, which carry over",
-   "version": "2.0",
+   "notes": "2.1: In Radio mode, the date next to the weather no longer disappears for up to a minute after switching back from Music.",
+   "version": "2.1",
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 2882336,
-   "sha256": "8a5174320deab73059d54ddc5f39c0051561b6811d9694ff42ed5e468fa80920",
+   "size": 2882384,
+   "sha256": "1c792ab6bb46e4a9a070ebab3d7e9c4735cc7167b777891690c26e3dfac117c6",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/mp3/firmware.bin"
   },
