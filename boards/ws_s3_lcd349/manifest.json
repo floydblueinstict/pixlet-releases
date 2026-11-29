@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:26:07Z",
+ "generated": "2026-11-29T10:36:25Z",
  "apps": [
   {
    "id": "calculator",
@@ -173,13 +173,13 @@
    "id": "mp3",
    "title": "Music",
    "description": "Music from the card and internet radio stations, with a spectrum analyzer; plays on Sonos and Google speakers too.",
-   "notes": "2.1: In Radio mode, the date next to the weather no longer disappears for up to a minute after switching back from Music.",
-   "version": "2.1",
+   "notes": "2.2: M4A files that stayed silent at 0:00 now play. Many long mixes (often HE-AAC, from Mixcloud or similar) store their audio settings in a compact form the player did not recognize.",
+   "version": "2.2",
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 2999440,
-   "sha256": "fd14afc776ba40df4f1505d150100f5ccad361f124ddfec1af2444c2fad7f10e",
+   "size": 2999184,
+   "sha256": "cd5d012a7ca2b24c4728c2435a5eb46f37b7047e1ba905597145d77d459672fa",
    "board": "ws_s3_lcd349",
    "url": "https://pixlet.blueinstinct.com/download/ws_s3_lcd349/mp3/firmware.bin"
   },
