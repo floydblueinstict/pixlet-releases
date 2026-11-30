@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:35:28Z",
+ "generated": "2026-11-30T21:12:26Z",
  "apps": [
   {
    "id": "calculator",
@@ -234,8 +234,8 @@
    "system": false,
    "beta": false,
    "category": "Everyday",
-   "size": 3443792,
-   "sha256": "58d5e46260bc16d1dd2f36ece3da40b2162b43211c6c734e143ba735745eebd1",
+   "size": 3443808,
+   "sha256": "09bf1b68702edb79372cdab757302881e407df632a6beae4943359fff0f240e0",
    "board": "ws_s3_lcd349",
    "url": "https://pixlet.blueinstinct.com/download/ws_s3_lcd349/rosary/firmware.bin"
   },
