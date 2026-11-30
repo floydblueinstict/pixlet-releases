@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:48:09Z",
+ "generated": "2026-11-30T19:35:28Z",
  "apps": [
   {
    "id": "calculator",
@@ -238,6 +238,20 @@
    "sha256": "d33af3a33b24e7556a391045238e87c6bd851f6bc7bc00c1b6faef0217c73c93",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/radio/firmware.bin"
+  },
+  {
+   "id": "rosary",
+   "title": "Holy Rosary",
+   "description": "The Holy Rosary, prayed with you: spoken narration leads every prayer, with the mysteries, meditations and artwork. Today's mysteries are suggested, and you can answer the prayers yourself.",
+   "notes": "1.0: The Holy Rosary, with spoken narration for every prayer. Choose the Joyful, Sorrowful, Glorious or Luminous Mysteries (today's are marked), then pray along: each mystery shows its picture and med",
+   "version": "1.0",
+   "system": false,
+   "beta": false,
+   "category": "Everyday",
+   "size": 3526272,
+   "sha256": "79e2484e3851b3ca07dc344ce3e9ba78d2177c8293f7bb647d6882331d00b5f1",
+   "board": "jc3248w535",
+   "url": "https://pixlet.blueinstinct.com/download/jc3248w535/rosary/firmware.bin"
   },
   {
    "id": "scores",
