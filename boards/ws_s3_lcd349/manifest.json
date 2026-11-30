@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:36:25Z",
+ "generated": "2026-11-30T17:48:09Z",
  "apps": [
   {
    "id": "calculator",
@@ -173,13 +173,13 @@
    "id": "mp3",
    "title": "Music",
    "description": "Music from the card and internet radio stations, with a spectrum analyzer; plays on Sonos and Google speakers too.",
-   "notes": "2.2: M4A files that stayed silent at 0:00 now play. Many long mixes (often HE-AAC, from Mixcloud or similar) store their audio settings in a compact form the player did not recognize.",
-   "version": "2.2",
+   "notes": "2.3: Songs with very long names in long-named album folders (common in big downloaded collections) were left out of the track list; they are all listed and play now.",
+   "version": "2.3",
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 2999184,
-   "sha256": "cd5d012a7ca2b24c4728c2435a5eb46f37b7047e1ba905597145d77d459672fa",
+   "size": 2999904,
+   "sha256": "e4540c295eeebe6c50bbe8240324e522cd78b53c3576db25739e59eaaa731734",
    "board": "ws_s3_lcd349",
    "url": "https://pixlet.blueinstinct.com/download/ws_s3_lcd349/mp3/firmware.bin"
   },
