@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:12:26Z",
+ "generated": "2026-12-01T23:53:46Z",
  "apps": [
   {
    "id": "calculator",
@@ -11,7 +11,7 @@
    "beta": false,
    "category": "Tools",
    "size": 1017584,
-   "sha256": "943f935ff700efc93d13ec381c575fa6cad9c454453f39646835d8777ca1f9e5",
+   "sha256": "d9e57a497ceb0102481d201bc388e03f7bdb440f488c0051e13ff2f218c1fca1",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/calculator/firmware.bin"
   },
@@ -25,7 +25,7 @@
    "beta": false,
    "category": "Everyday",
    "size": 3081584,
-   "sha256": "f775d1b795ffefb4d6e651332da92a98c451ef269ccf6ef64ec630d7a45eb4e8",
+   "sha256": "36ae62b5ff4057cc4c5081ae477d840f5d31c91639e0a704e57fed6e3526ab72",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/calm/firmware.bin"
   },
@@ -38,8 +38,8 @@
    "system": true,
    "beta": false,
    "category": "Time",
-   "size": 1993536,
-   "sha256": "af5d8b95d2581b4f7642468ffe0ac9db6f0400c2460eeab17d3962f3c7cad54f",
+   "size": 1995616,
+   "sha256": "44cf3185be8f0da49b22136913fbe583dc40715124f7c1a69f2bf7ea3193b1c8",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/clock/firmware.bin"
   },
@@ -52,8 +52,8 @@
    "system": false,
    "beta": false,
    "category": "Markets",
-   "size": 1891536,
-   "sha256": "e8156cd66c534d032f3a14724d54b5bf756daeaeced8533ff428211f43fc1c8f",
+   "size": 1893824,
+   "sha256": "2002365c843b99dcf4634cfaf5d29d16c75573b6b7895be0cf75f16ec319e06a",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/crypto-monitor/firmware.bin"
   },
@@ -66,8 +66,8 @@
    "system": false,
    "beta": false,
    "category": "Markets",
-   "size": 1661328,
-   "sha256": "6cee91b56ac15fb342a3a46a46b5d7164567d4a7b5f30be66e70cf1f7474f0ff",
+   "size": 1663424,
+   "sha256": "5d39da895a66a1b039a88969974e04b44e5558f10411215bc37aaa3a2b1b5f16",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/currency/firmware.bin"
   },
@@ -81,7 +81,7 @@
    "beta": false,
    "category": "Games",
    "size": 1047456,
-   "sha256": "2076d842f43d2791485e200e500903eac5f9709dfade40ae79dbe2d5345b990c",
+   "sha256": "bac908d44406ffbd6b8a14452456df289a0304623224fe27843f97225a572ca9",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/dice/firmware.bin"
   },
@@ -94,8 +94,8 @@
    "system": false,
    "beta": false,
    "category": "Everyday",
-   "size": 1520144,
-   "sha256": "013471fbfe6c7c1018c7356560c5791b6464a96ab026bf0f3b0690c465f4c125",
+   "size": 1522224,
+   "sha256": "74165a0b80afbd1f05c4675cbbd7d5ca32df2e4677a90dbbdf54d911d82ccb43",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/habits/firmware.bin"
   },
@@ -109,7 +109,7 @@
    "beta": false,
    "category": "Tools",
    "size": 1669536,
-   "sha256": "8315317a51f5f112803dcb8fe5fc00a7bdd89f09e318668533ce3b60181c3370",
+   "sha256": "fbcdb5191c638018e32b5ac7aca03d1ab754d38eecd9db40841c227ff58349ce",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/idisplay/firmware.bin"
   },
@@ -123,7 +123,7 @@
    "beta": false,
    "category": "Time",
    "size": 1013600,
-   "sha256": "f8362dae65a5fb270fa087eea245b8bf22eef6d0936080d018d7a30ded4c8c70",
+   "sha256": "8538c8e72d74838936f7e50838a0c7ec352bf366dc2c9be59dc6115f283ff968",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/kitchen/firmware.bin"
   },
@@ -131,13 +131,13 @@
    "id": "launcher",
    "title": "Launcher",
    "description": "The app menu itself. Installs when you next start any app.",
-   "notes": "3.73: The Radio card opens the Music Pixlet's new Radio mode (Music 2.0 and later), on your last station. With an older Music it still opens the Internet Radio Pixlet.",
-   "version": "3.73",
+   "notes": "3.74: A calmer, easier My Pixlets: bigger indigo tiles, four to a row, each with a color for its kind (time, markets, media...) and a note when it is kept on the device. Old copies of World Time, Time",
+   "version": "3.74",
    "system": false,
    "beta": false,
    "category": "Home",
-   "size": 1882336,
-   "sha256": "077d8c1d89434ee1a77527da7cb8b16fa6fefa070890d6fd6ed5520643b42b7f",
+   "size": 1883120,
+   "sha256": "77975a15f53ab21d24c6bf2ebd5f4babf294a9378f8061ace7a1be6c49f0185b",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/launcher/firmware.bin"
   },
@@ -151,7 +151,7 @@
    "beta": false,
    "category": "Tools",
    "size": 1215344,
-   "sha256": "5af28655d37ed72d1c4b5b45273ede0a9e3c761bb0a6c3025267c950b5268267",
+   "sha256": "bfdeb94a7e395f4752b9ae84fae81cca82ef83e6a11cc3c378fea255eba0ba2b",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/macropad/firmware.bin"
   },
@@ -164,8 +164,8 @@
    "system": false,
    "beta": false,
    "category": "Markets",
-   "size": 1640928,
-   "sha256": "9f3bf19d25007372c0a679244848e19fdfc23f27e7e3141e01be379fe6e2412f",
+   "size": 1643184,
+   "sha256": "72621d819f5631a67bd3b9877f14aa7c7b9abe7a5525eccfbc3b210172d8f083",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/markets/firmware.bin"
   },
@@ -179,7 +179,7 @@
    "beta": false,
    "category": "Games",
    "size": 956528,
-   "sha256": "5ef289262de7c8f6e3b2c55ab76b162d05e677025f20d9f93a0bb6ece4287dce",
+   "sha256": "6ecf0002623a7aaa922a4da3996a536058dbcae7823d9b68237a0765220d5305",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/memory-game/firmware.bin"
   },
@@ -187,13 +187,13 @@
    "id": "mp3",
    "title": "Music",
    "description": "Music from the card and internet radio stations, with a spectrum analyzer; plays on Sonos and Google speakers too.",
-   "notes": "2.3: Songs with very long names in long-named album folders (common in big downloaded collections) were left out of the track list; they are all listed and play now.",
-   "version": "2.3",
+   "notes": "2.5: A new look, in the same indigo and cream as the home screen. Music has a big round play button, a seek bar you can drag, the song title on one line that scrolls, and labeled Songs, Folders, Queue",
+   "version": "2.5",
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 2882880,
-   "sha256": "d57590b8ba545909b78be8eccb46faad69ff998a565a3d5fb0edd156eef25c7b",
+   "size": 2836256,
+   "sha256": "8758e9d37ff235fe75e25d333bfdea86546a60b9b1f975a52f20e7bcec3199db",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/mp3/firmware.bin"
   },
@@ -206,8 +206,8 @@
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 1569552,
-   "sha256": "deda27e9752cbc087ddcf3f44ec5ccf203fe4c1bc0fb81f6ff6dd2a55fd02076",
+   "size": 1571232,
+   "sha256": "9d0e27b1d2dbe0b129c311256037698eb9047392f88e93fe93a5b5c90422029a",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/photos/firmware.bin"
   },
@@ -221,7 +221,7 @@
    "beta": false,
    "category": "Time",
    "size": 1012768,
-   "sha256": "464329229d0c346ff09e28fbd08f111401bb77897ae61edbacf520da21017df8",
+   "sha256": "f01477260442bd69efee63bbbb247ad33119d1a8a912f3bd3cc28271eddecbcd",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/pomodoro/firmware.bin"
   },
@@ -234,8 +234,8 @@
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 2778832,
-   "sha256": "d33af3a33b24e7556a391045238e87c6bd851f6bc7bc00c1b6faef0217c73c93",
+   "size": 2782384,
+   "sha256": "5ec82f77641682e143b9939edcf2d33ee449c13fc4955c55763e8c0b88ea59d7",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/radio/firmware.bin"
   },
@@ -249,7 +249,7 @@
    "beta": false,
    "category": "Everyday",
    "size": 3526096,
-   "sha256": "798edcff49434bf9a240c7b246b896401d576edd069ecbe6f15df18a9dc04ab7",
+   "sha256": "ffb1b1fbffbc2a5e63454a019df86dfcaf1f23b3544f4d9ef1f1e7dc52a43198",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/rosary/firmware.bin"
   },
@@ -263,7 +263,7 @@
    "beta": false,
    "category": "Games",
    "size": 1049744,
-   "sha256": "baf9a796250cab5e6867c2d1173f75a101b1981af7b76cc5a60a24eeeae9f309",
+   "sha256": "0f0dd5eb83f5f22045264d2bcee5e6b41e46daff94a0b242791df06db1b50471",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/scores/firmware.bin"
   },
@@ -277,7 +277,7 @@
    "beta": false,
    "category": "Tools",
    "size": 1555600,
-   "sha256": "ae293fff20b361c8a7b093f5a66913c7ef7d3fe3a359049e87e4a77e39bf1b2e",
+   "sha256": "ee476cea43f32008fd867f2cad9348b1520670401b8334b3de185081d1f3c535",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/sdmanager/firmware.bin"
   },
@@ -290,8 +290,8 @@
    "system": false,
    "beta": false,
    "category": "Everyday",
-   "size": 1517632,
-   "sha256": "b2aec16868bf3ae82ef2b23362a0c48ef9d41c0652546b56a426400353841012",
+   "size": 1519808,
+   "sha256": "874cfbd4795f691e5e1b491aa641255f399394f1fd6709c82b67cfad6512f38d",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/sleep/firmware.bin"
   },
@@ -304,8 +304,8 @@
    "system": false,
    "beta": true,
    "category": "Markets",
-   "size": 1745568,
-   "sha256": "7a6b2e15e1c0e4a854a87d388a09b44b755b732f0e03932710fce446832d1744",
+   "size": 1747840,
+   "sha256": "adec579adf470256e5325f7f42fd2bd1b66a7f96ed6d6a0d93c40556e8a1d011",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/solo-miner/firmware.bin"
   },
@@ -318,8 +318,8 @@
    "system": false,
    "beta": false,
    "category": "Learning",
-   "size": 1618976,
-   "sha256": "b9056895c0a11a016e240d2ca340fca1531a28a1b69a683d37c943e38868c9cc",
+   "size": 1621088,
+   "sha256": "ce4c1448e6e2343e82fbaa01975d8860cf62d613fcce1af5620910ed1e7582af",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/spanish/firmware.bin"
   },
@@ -332,8 +332,8 @@
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 1861120,
-   "sha256": "77a2c9d6228e39b3ba358d8f9517aad210397f39aa1c0f4122a2cca906e295b7",
+   "size": 1863152,
+   "sha256": "4e8c5afb70b21e2232d8c16a4840f7f0245650963c9ecc5fab4d55f91a094161",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/speaker-remote/firmware.bin"
   },
@@ -346,8 +346,8 @@
    "system": false,
    "beta": false,
    "category": "Tools",
-   "size": 1554384,
-   "sha256": "574eb6576df85a390c477f61072d27214a350417b8432299c144c784d8d16af7",
+   "size": 1556672,
+   "sha256": "d865e5bf51cd7ca3a73d0f7d4d43a01af54a7dab78f3acf6238bb1bb97fd7ba9",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/spy-sweep/firmware.bin"
   },
@@ -360,8 +360,8 @@
    "system": false,
    "beta": false,
    "category": "Learning",
-   "size": 1536352,
-   "sha256": "1aec5d251703cfe94e5849f6c99ed7ddd17ba0a7d56b4198763f167a844d6dc5",
+   "size": 1538480,
+   "sha256": "bd0ba2447b30b729a08860d880b7d4d94f8845a4591a49b88d24f7a9fa0f2824",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/techday/firmware.bin"
   },
@@ -375,7 +375,7 @@
    "beta": false,
    "category": "Tools",
    "size": 1290576,
-   "sha256": "bc796bf26fa03b87c8661da0138582a6b4debeeb0d33c7a6606d93c90f2b5164",
+   "sha256": "6beecfeb88d57a16f460426b8136bd65f9af06b9db46470a55be9746d4ef6b56",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/tv-remote/firmware.bin"
   },
@@ -389,7 +389,7 @@
    "beta": false,
    "category": "Everyday",
    "size": 1145680,
-   "sha256": "01aae4d6245a8a61f54f00ec1c59231c7cfc1593a8cf94f81205c0cde8ceebe2",
+   "sha256": "123be881335eb4af054e10f3f802ad2071fba6b0394d60dd45d7f708ab2621d9",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/vertigo/firmware.bin"
   },
@@ -402,8 +402,8 @@
    "system": false,
    "beta": false,
    "category": "Everyday",
-   "size": 1661488,
-   "sha256": "cd4105f13624ddeeecdd9cea2d638c3709b35c8f866d8c3bd26085229cea9fe8",
+   "size": 1663440,
+   "sha256": "a958b3bd0b8831ac6d6fdb36d3b67a384a5180f29f2e8ef9d131a9aac437111a",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/weather/firmware.bin"
   }
