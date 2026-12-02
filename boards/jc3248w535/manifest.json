@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:53:46Z",
+ "generated": "2026-12-02T08:36:52Z",
  "apps": [
   {
    "id": "calculator",
@@ -131,13 +131,13 @@
    "id": "launcher",
    "title": "Launcher",
    "description": "The app menu itself. Installs when you next start any app.",
-   "notes": "3.74: A calmer, easier My Pixlets: bigger indigo tiles, four to a row, each with a color for its kind (time, markets, media...) and a note when it is kept on the device. Old copies of World Time, Time",
-   "version": "3.74",
+   "notes": "3.75: Holy Rosary is listed under Everyday in My Pixlets, next to Calm and Sleep, instead of Tools.",
+   "version": "3.75",
    "system": false,
    "beta": false,
    "category": "Home",
-   "size": 1883120,
-   "sha256": "77975a15f53ab21d24c6bf2ebd5f4babf294a9378f8061ace7a1be6c49f0185b",
+   "size": 1883136,
+   "sha256": "bef98944305248817f2f3e1b909ab76dc948e6209eb9273f5fc14e7474c4ae43",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/launcher/firmware.bin"
   },
