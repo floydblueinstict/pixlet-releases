@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:36:52Z",
+ "generated": "2026-12-09T09:11:57Z",
  "apps": [
   {
    "id": "calculator",
@@ -33,13 +33,13 @@
    "id": "clock",
    "title": "Clock",
    "description": "Clock, World Time, Stopwatch and Timers in one: six alarms, an hourly bell and spoken time, city clocks, laps, four countdown timers.",
-   "notes": "1.5: The battery percentage in the header now keeps updating while the Pixlet is open (it used to show the figure from when the Pixlet started, so a charging battery looked stuck).",
-   "version": "1.5",
+   "notes": "1.6: The home screen now announces the time on the hour as soon as Clock has been opened once. Before, it only played its two-note chime until you changed one of Clock's chime settings.",
+   "version": "1.6",
    "system": true,
    "beta": false,
    "category": "Time",
-   "size": 1995616,
-   "sha256": "44cf3185be8f0da49b22136913fbe583dc40715124f7c1a69f2bf7ea3193b1c8",
+   "size": 1995664,
+   "sha256": "731f90d02513cb1f1e85077d864b4c84e8e03edd8f853487413cc9df21b5dafd",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/clock/firmware.bin"
   },
@@ -187,13 +187,13 @@
    "id": "mp3",
    "title": "Music",
    "description": "Music from the card and internet radio stations, with a spectrum analyzer; plays on Sonos and Google speakers too.",
-   "notes": "2.5: A new look, in the same indigo and cream as the home screen. Music has a big round play button, a seek bar you can drag, the song title on one line that scrolls, and labeled Songs, Folders, Queue",
-   "version": "2.5",
+   "notes": "2.6: Radio stations no longer drop out now and then: WiFi stays fully awake while a station plays on the device. The spectrum bars in Music and Radio now follow the sound. Before, they sat at the top ",
+   "version": "2.6",
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 2836256,
-   "sha256": "8758e9d37ff235fe75e25d333bfdea86546a60b9b1f975a52f20e7bcec3199db",
+   "size": 2837680,
+   "sha256": "3ed49f4e27a49968de0df047bb89cc21d4b09de90d6eb919ae5ff4d21b8684bc",
    "board": "jc3248w535",
    "url": "https://pixlet.blueinstinct.com/download/jc3248w535/mp3/firmware.bin"
   },

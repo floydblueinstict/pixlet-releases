@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:36:52Z",
+ "generated": "2026-12-09T09:11:57Z",
  "apps": [
   {
    "id": "calculator",
@@ -33,13 +33,13 @@
    "id": "clock",
    "title": "Clock",
    "description": "Clock, World Time, Stopwatch and Timers in one: six alarms, an hourly bell and spoken time, city clocks, laps, four countdown timers.",
-   "notes": "1.5: The battery percentage in the header now keeps updating while the Pixlet is open (it used to show the figure from when the Pixlet started, so a charging battery looked stuck).",
-   "version": "1.5",
+   "notes": "1.6: The home screen now announces the time on the hour as soon as Clock has been opened once. Before, it only played its two-note chime until you changed one of Clock's chime settings.",
+   "version": "1.6",
    "system": true,
    "beta": false,
    "category": "Time",
-   "size": 2115232,
-   "sha256": "d4b32c9df47a42296122cc8f90498035c831b40e287d841b0e0aa8d6b9b17840",
+   "size": 2115280,
+   "sha256": "a316fa42394e6fc37ce99e631dcae25a1aeda01661665f669b121305e3621997",
    "board": "ws_s3_lcd349",
    "url": "https://pixlet.blueinstinct.com/download/ws_s3_lcd349/clock/firmware.bin"
   },
@@ -173,13 +173,13 @@
    "id": "mp3",
    "title": "Music",
    "description": "Music from the card and internet radio stations, with a spectrum analyzer; plays on Sonos and Google speakers too.",
-   "notes": "2.5: A new look, in the same indigo and cream as the home screen. Music has a big round play button, a seek bar you can drag, the song title on one line that scrolls, and labeled Songs, Folders, Queue",
-   "version": "2.5",
+   "notes": "2.6: Radio stations no longer drop out now and then: WiFi stays fully awake while a station plays on the device. The spectrum bars in Music and Radio now follow the sound. Before, they sat at the top ",
+   "version": "2.6",
    "system": false,
    "beta": false,
    "category": "Media",
-   "size": 3009840,
-   "sha256": "be19eb55be3ea9022d1491ea73f001e6e864d98c464899c77dfbe1b83279aaf0",
+   "size": 3011024,
+   "sha256": "30ab7d7b93f4862ae224920132da65eef4939ba57b44719b7f3b7c2775df8184",
    "board": "ws_s3_lcd349",
    "url": "https://pixlet.blueinstinct.com/download/ws_s3_lcd349/mp3/firmware.bin"
   },
